@@ -1,0 +1,6 @@
+{
+  "name": "Cloud Agent Hub",
+  "description": "An interactive console for configuring, simulating, and deploying AI agents on Google Cloud. It generates custom Docker and Kubernetes configurations, orchestrates server-side Gemini-powered agent chats with search grounding, visualizes real-time autoscaling traffic, and manages IAM/Secret credentials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
